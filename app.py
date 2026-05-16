@@ -313,7 +313,7 @@ def show_visualisation_page(df):
     monthly = (
         filtered.set_index("datetime")
         .groupby("station")["PM2.5"]
-        .resample("M")
+        .resample("ME")
         .mean()
         .reset_index()
     )
